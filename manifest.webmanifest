@@ -1,0 +1,16 @@
+{
+  "name": "予算を教えてやるﾝﾈ",
+  "short_name": "予算ﾝﾈ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffd83d",
+  "theme_color": "#ff9800",
+  "icons": [
+    {
+      "src": "assets/01.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
